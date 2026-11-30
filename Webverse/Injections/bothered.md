@@ -1,4 +1,4 @@
-# Second-Order SQL Injection in User Donation History (`donations.php`)
+# Bothered Challenge
 
 ## Lab Description
 Kindred Fund was built by a small team over two weekends for a hackathon. While user input is parameterised when initially stored in the database, the application takes a shortcut when retrieving that stored data on the way back out. The objective is to identify and exploit this flaw to extract sensitive information from the backend database.
